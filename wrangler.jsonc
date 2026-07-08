@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aehrcareer-site",
+  "compatibility_date": "2026-07-08",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "aehrcareer"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
